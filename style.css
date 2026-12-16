@@ -39,6 +39,8 @@ li a {
   text-decoration: none;
   transition: background 0.15s;
 }
+li a:has(img) { display: flex; align-items: center; gap: 1rem; }
+li img { flex: none; width: 48px; height: 48px; border-radius: 11px; object-fit: contain; }
 li a:hover, li a:focus-visible { background: var(--card-hover); }
 li b { display: block; color: var(--accent); font-weight: 600; margin-bottom: 0.125rem; }
 li span { color: var(--dim); font-size: 0.975rem; }
